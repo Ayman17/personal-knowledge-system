@@ -5,12 +5,12 @@ import org.springframework.web.bind.annotation.GetMapping;
 
 
 @RestController
-public class HelloController {
+public class NoteController {
     
 
     @GetMapping("/")
     public String index() {
-        return "Hello PKS";
+        return "Hello to PKS";
     }
     
 }
